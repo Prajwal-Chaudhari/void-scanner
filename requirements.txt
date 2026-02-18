@@ -1,0 +1,6 @@
+playwright
+streamlit
+schedule
+pandas
+openai
+requests

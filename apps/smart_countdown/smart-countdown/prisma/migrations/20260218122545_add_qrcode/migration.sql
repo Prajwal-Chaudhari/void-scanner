@@ -1,0 +1,9 @@
+-- CreateTable
+CREATE TABLE "QRCode" (
+    "id" TEXT NOT NULL PRIMARY KEY,
+    "shop" TEXT NOT NULL,
+    "title" TEXT NOT NULL,
+    "targetUrl" TEXT NOT NULL,
+    "scans" INTEGER NOT NULL DEFAULT 0,
+    "createdAt" DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
