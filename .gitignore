@@ -1,9 +1,3 @@
-# Node
-node_modules/
-dist/
-.cache/
-.turbo/
-
 # Python
 __pycache__/
 *.py[cod]
@@ -12,21 +6,19 @@ venv/
 .venv/
 env/
 
-# Shopify / Remix
-.shopify/
-.env
+# Database
+*.db
 *.sqlite
-*.sqlite-journal
-
-# VS Code
-.vscode/
-
-# System
-thumbs.db
-.DS_Store
+*.sqlite3
 
 # Logs
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+*.log
 monetization_report.txt
+
+# System
+.DS_Store
+thumbs.db
+
+# IDE
+.vscode/
+.idea/

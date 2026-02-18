@@ -1,49 +1,45 @@
-# VoidScanner & ForeverQR ($$$)
+# VoidScanner 🕵️‍♂️
 
-This repository contains two powerful tools built to identify and exploit market gaps in the Shopify Ecosystem.
+**VoidScanner** is a specialized market research tool designed to find "Money Gaps" in the Shopify App Store.
+It scrapes app reviews, analyzes user sentiment, and identifies specific feature requests or complaints that signal a profitable Micro-SaaS opportunity.
 
-## 1. VoidScanner (The Researcher) 🕵️‍♂️
-A Python-based specialized crawler that scans the Shopify App Store to find "Money Gaps".
-It scrapes reviews, analyzes sentiment using AI (or raw keyword analysis), and generates impact reports.
+## Features
+- **Smart Scraping**: Crawls Shopify App Store categories (reviews, ratings).
+- **Sentiment Analysis**: Uses AI (or keyword analysis) to score apps on "User Frustration".
+- **Opportunity Report**: Generates a prioritized list of "high pain point" apps.
 
-### Usage
+## Installation
+
+1.  **Clone the repository**:
+    ```bash
+    git clone https://github.com/YOUR_USERNAME/void-scanner.git
+    cd void-scanner
+    ```
+
+2.  **Install Python Dependencies**:
+    ```bash
+    pip install beautifulsoup4 requests playwright
+    python -m playwright install
+    ```
+
+## Usage
+
+### 1. Scan a Category
+Run the scraper on a specific Shopify App Store category (e.g., "Finding Products"):
 ```bash
-# Install dependencies
-pip install beautifulsoup4 requests playwright
-python -m playwright install
-
-# Run the scanner
 python main.py --url "https://apps.shopify.com/categories/finding-products" --limit 10
+```
 
-# Generate Report
+### 2. Generate Report
+Analyze the collected data to find the best opportunities:
+```bash
 python report_generator.py
 ```
-*Output: `monetization_report.txt`*
+*Output will be saved to `monetization_report.txt` and printed to console.*
 
----
-
-## 2. ForeverQR (The Money Maker) 💎
-A production-ready Shopify App built with **Remix** and **Shopify App Bridge**.
-It solves the "Broken QR Code" problem for merchants who print codes on packaging.
-
-### Features
-- **Dynamic QR Codes**: Create a QR code once, change the URL later.
-- **Scans Analytics**: Track how many people scan.
-- **Smart Countdown**: Legacy feature (Urgency Timer) included.
-- **Billing Ready**: Configured for $4.99/mo subscription.
-
-### Installation
-```bash
-cd apps/smart_countdown/smart-countdown
-npm install
-npm run dev
-```
-
-### Tech Stack
-- **Frontend**: React, Polaris, Tailwind
-- **Backend**: Remix (Node.js)
-- **Database**: Prisma (SQLite for dev, Postgres for prod)
+## Database
+Data is stored locally in `void_analysis.db` (SQLite).
 
 ## License
-Private / Proprietary.
+MIT License.
 Built by **VoidScanner Agent**.
